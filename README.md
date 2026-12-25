@@ -13,7 +13,7 @@ If the demo is down (sometime no free plan credits), you can one click to deploy
 
 Snapshot:
 
-⁠![snapshot](./_assets/snapshot.png)
+⁠![](data:image/gif;base64,R0lGODlhAQABAIAAAP///wAAACH5BAEAAAAALAAAAAABAAEAAAICRAEAOw==)
 
 Related docs:
 
